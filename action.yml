@@ -1,0 +1,12 @@
+name: Repotell
+description: Keeps your README accurate, from inside your own CI
+inputs:
+  token:
+    description: Token used to push the README branch and open the pull request
+    default: ${{ github.token }}
+runs:
+  using: docker
+  image: docker://ghcr.io/sandeepguptax2003/repotell:dev
+  args: [publish]
+  env:
+    GITHUB_TOKEN: ${{ inputs.token }}

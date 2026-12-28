@@ -1,0 +1,21 @@
+Repotell licence, preview version
+
+Copyright (c) 2026 Sandeep Gupta. All rights reserved.
+
+1. What this covers. The Repotell action and the Repotell engine image. Third-party
+   software inside the image keeps its own licences, listed in THIRD-PARTY.txt next to
+   the engine.
+
+2. What you may do. You may download and run Repotell, unchanged, to create and update
+   documentation for repositories that you or your organization own or work on. Writing
+   README text through the Repotell service needs a Repotell plan. The commands that send
+   nothing, such as "doctor" and "run --dry-run", need no plan.
+
+3. What you may not do. You may not change, sell, sublicense or pass on Repotell, offer it
+   to others as a service, or get around its limits. You may not take it apart to rebuild
+   its source, except where the law gives you that right.
+
+4. End. These rights end if you break this licence.
+
+5. No warranty. Repotell is provided as it is, without warranty of any kind. As far as the
+   law allows, the copyright holder is not liable for any damage that comes from using it.
