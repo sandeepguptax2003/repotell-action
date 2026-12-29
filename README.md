@@ -18,7 +18,11 @@ The job needs `contents: write` and `pull-requests: write`, and a checkout with 
 
 ## See what would be sent
 
-Your full source code stays on the runner. Repotell sends a summary, such as file paths and the names of functions and routes. This prints the exact summary for a repository, with the network turned off:
+By default, your source code stays on the runner. Repotell sends a summary, such as file paths and the names of functions and routes.
+
+If you turn on the `send_files` beta, it also sends parts of your source files, docs and setup files, up to 60 KB for each README. Up to 14 KB of that is lines from other code files that match the new text. They are chosen during a real run, and its log lists where they came from.
+
+This prints the summary, and the selected files if the beta is on, with the network turned off:
 
 ```sh
 docker run --rm --network none -v "$PWD:/repo:ro" ghcr.io/sandeepguptax2003/repotell:dev run --dry-run
